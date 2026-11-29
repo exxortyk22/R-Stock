@@ -1,0 +1,20 @@
+{
+  "name": "r-store-blox-fruits",
+  "version": "1.1.0",
+  "description": "R Store: stock de Blox Fruits, stock en vivo y efectos por rareza",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "imagenes": "node descargar-imagenes.js"
+  },
+  "keywords": ["blox-fruits", "stock", "r-store"],
+  "license": "ISC",
+  "type": "commonjs",
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "cheerio": "^1.0.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
